@@ -64,5 +64,167 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CaptionPro is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://captionpro.io/
+CaptionPro is a web app and MCP service that adds automatic captions and subtitles to short videos, timing every word to the hundredth of a second. Users and AI agents (Claude, ChatGPT, Cursor and other MCP clients) can upload a video, transcribe it with speech-to-text, edit any word or its timing, pick one of several burned-in caption styles, and export an MP4 for TikTok, Reels, Shorts and X or an SRT/VTT subtitle file. Agent access runs through the CaptionPro MCP server at https://captionpro.io/api/mcp, and a free plan is available with no card required.
+
+**Areas:** Company · Captions · Subtitles · Video · Speech-to-Text · Transcription · MCP · AI Agents
+
+## CaptionPro on APIs.io
+
+Everything profiled for CaptionPro is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/captionpro-io/](https://apis.io/providers/captionpro-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [CaptionPro MCP API](https://apis.io/apis/captionpro-io/captionpro-io-mcp-api/) — The MCP endpoint: the tool list and the tool calls.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [CaptionPro Agentic Access](https://apis.io/agentic-access/captionpro-io/captionpro-io-agentic-access/)
+
+#### JSON Schema (15)
+
+The data models the API reads and writes.
+
+- [complete_upload](https://apis.io/schemas/captionpro-io/captionpro-io-complete-upload/)
+- [create_upload](https://apis.io/schemas/captionpro-io/captionpro-io-create-upload/)
+- [edit_transcript](https://apis.io/schemas/captionpro-io/captionpro-io-edit-transcript/)
+- [get_account](https://apis.io/schemas/captionpro-io/captionpro-io-get-account/)
+- [get_export](https://apis.io/schemas/captionpro-io/captionpro-io-get-export/)
+- [get_transcript](https://apis.io/schemas/captionpro-io/captionpro-io-get-transcript/)
+- [get_upload_urls](https://apis.io/schemas/captionpro-io/captionpro-io-get-upload-urls/)
+- [get_video](https://apis.io/schemas/captionpro-io/captionpro-io-get-video/)
+- [import_captions](https://apis.io/schemas/captionpro-io/captionpro-io-import-captions/)
+- [list_styles](https://apis.io/schemas/captionpro-io/captionpro-io-list-styles/)
+- [list_videos](https://apis.io/schemas/captionpro-io/captionpro-io-list-videos/)
+- [set_style](https://apis.io/schemas/captionpro-io/captionpro-io-set-style/)
+- [show_upload_box](https://apis.io/schemas/captionpro-io/captionpro-io-show-upload-box/)
+- [start_export](https://apis.io/schemas/captionpro-io/captionpro-io-start-export/)
+- [transcribe](https://apis.io/schemas/captionpro-io/captionpro-io-transcribe/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Captionpro Io Context](https://apis.io/jsonld/captionpro-io/captionpro-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CaptionPro API Rules](https://apis.io/rules/captionpro-io/captionpro-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [CaptionPro Authentication](https://apis.io/security/captionpro-io/captionpro-io-authentication/)
+- [CaptionPro Domain Security](https://apis.io/security/captionpro-io/captionpro-io-domain-security/)
+- [CaptionPro Vulnerability Disclosure](https://apis.io/security/captionpro-io/captionpro-io-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [CaptionPro Scopes](https://apis.io/scopes/captionpro-io/captionpro-io-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [CaptionPro Plans Pricing](https://apis.io/plans/captionpro-io/captionpro-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [CaptionPro Rate Limits](https://apis.io/rate-limits/captionpro-io/captionpro-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://captionpro.io/)
+- [Documentation](https://captionpro.io/docs)
+- [Getting started](https://captionpro.io/docs/connect)
+- [API reference](https://captionpro.io/docs/tools)
+- [Pricing](https://captionpro.io/pricing)
+- [Support](https://captionpro.io/support)
+- [Blog](https://captionpro.io/blog)
+- [Security](https://captionpro.io/.well-known/security.txt)
+- [Terms of service](https://captionpro.io/terms)
+- [Privacy policy](https://captionpro.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 67.1** — exemplar · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 91.7 |
+| Contract quality | 70.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.2 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 71.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | yes |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | yes |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/captionpro-io/](https://apis.io/providers/captionpro-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for CaptionPro: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/captionpro-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
